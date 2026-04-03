@@ -137,3 +137,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Base de Datos local
+database.sqlite
+*.sqlite
+
+# Imágenes subidas por el artista
+uploads/
+
+# Sistema operativo Windows
+Thumbs.db
